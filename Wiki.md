@@ -1,0 +1,1 @@
+Use o menu lateral de navegação para alternar entre páginas.
