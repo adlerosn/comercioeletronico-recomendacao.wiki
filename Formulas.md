@@ -1,0 +1,2 @@
+![similaridade de Pearson](https://raw.githubusercontent.com/adlerosn/comercioeletronico-recomendacao/master/wiki-images/tex-formulas/similaridade.pdf.png)
+![predicao](https://raw.githubusercontent.com/adlerosn/comercioeletronico-recomendacao/master/wiki-images/tex-formulas/predicao.pdf.png)
